@@ -43,8 +43,9 @@
 /* ---------- el mapa del norte ----------
    La imagen de la lámina 15, sin sus rótulos, y los rótulos encima en HTML
    para que vayan traducidos. La leyenda va al lado; en angosto, debajo. Los
-   nombres de los cables se esconden en el teléfono: no caben. */
-.el-mapa { display: flex; gap: 24px; align-items: flex-start; }
+   nombres de los cables se esconden en el teléfono: no caben. El par mapa +
+   leyenda mide menos que la figura, así que va centrado. */
+.el-mapa { display: flex; gap: 24px; align-items: flex-start; justify-content: center; }
 .el-mapa-img { position: relative; flex: 0 1 470px; min-width: 0;
                border-radius: 12px; overflow: hidden; background: #050F19; }
 .el-mapa-img img { display: block; width: 100%; height: auto; }
