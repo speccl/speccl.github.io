@@ -77,11 +77,12 @@
   .el-rot.el-cable { display: none; }
 }
 
-/* ---------- la presentación adjunta ----------
-   La tarjeta del cierre de columna.css, con el peso del archivo al lado del
-   botón: este PDF pesa más de 30 MB y quien descarga en el teléfono quiere
-   saberlo antes. */
-.el-adjunto .co-btn { margin-right: 14px; }
+/* ---------- las descargas del cierre ----------
+   La tarjeta del cierre de columna.css con los dos PDF, cada uno con su peso
+   al lado del botón: la presentación pasa de 30 MB y quien descarga en el
+   teléfono quiere saberlo antes. */
+.el-descargas { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
+.el-desc { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
 .el-adjunto-meta { display: inline-block; font-size: 13px; letter-spacing: .04em;
                    color: #9FBAC7; vertical-align: middle; }
 
@@ -92,11 +93,13 @@
    el relleno de computador: partido en dos se pisaba con el «Sigue». */
 @media (max-width: 640px) {
   .vt-fuente { white-space: normal; margin-left: 0; }
+  .el-desc { flex: 1 1 100%; justify-content: center; }
+  .el-desc .co-btn { flex: 1 1 100%; justify-content: center; }
 }
 @media (max-width: 430px) {
-  .co-btns .co-btn { padding-inline: 14px; font-size: 15px; gap: 8px;
+  .co-btns .co-btn, .el-desc .co-btn { padding-inline: 14px; font-size: 15px; gap: 8px;
                      text-align: center; }
 }
 @media (max-width: 380px) {
-  .co-btns .co-btn { padding-inline: 12px; font-size: 14px; }
+  .co-btns .co-btn, .el-desc .co-btn { padding-inline: 12px; font-size: 14px; }
 }
