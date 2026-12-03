@@ -44,6 +44,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.spec.cl/es/columnas/vertimiento-y-baterias/"/>
   </url>
   <url>
+    <loc>https://www.spec.cl/en/columnas/viva-el-mercado-electrico/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.spec.cl/es/columnas/viva-el-mercado-electrico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.spec.cl/en/columnas/viva-el-mercado-electrico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.spec.cl/es/columnas/viva-el-mercado-electrico/"/>
+  </url>
+  <url>
     <loc>https://www.spec.cl/en/estrategia-y-regulacion/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.spec.cl/es/estrategia-y-regulacion/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.spec.cl/en/estrategia-y-regulacion/"/>
@@ -252,6 +258,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.spec.cl/es/columnas/vertimiento-y-baterias/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.spec.cl/en/columnas/vertimiento-y-baterias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.spec.cl/es/columnas/vertimiento-y-baterias/"/>
+  </url>
+  <url>
+    <loc>https://www.spec.cl/es/columnas/viva-el-mercado-electrico/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.spec.cl/es/columnas/viva-el-mercado-electrico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.spec.cl/en/columnas/viva-el-mercado-electrico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.spec.cl/es/columnas/viva-el-mercado-electrico/"/>
   </url>
   <url>
     <loc>https://www.spec.cl/es/estrategia-y-regulacion/</loc>
@@ -483,5 +495,8 @@
   </url>
   <url>
     <loc>https://www.spec.cl/publicaciones/2026-licitacion-2026-01-herramienta-adjudicacion.pdf</loc>
+  </url>
+  <url>
+    <loc>https://www.spec.cl/publicaciones/2026-segunda-electrificacion-charla-acera.pdf</loc>
   </url>
 </urlset>

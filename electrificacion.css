@@ -1,0 +1,88 @@
+/* ============================================================
+   COLUMNA «EL MERCADO ELÉCTRICO HA MUERTO. ¡VIVA EL MERCADO ELÉCTRICO!»
+   Va después de columna.css y vertimiento.css; namespace .el-*
+   ============================================================ */
+
+/* ---------- el dibujo del hero ----------
+   La electricidad en Chile de 1945 a 2035, en escala logarítmica y sin
+   rótulos: la historia en dorado hasta 2000, en blanco después, y el abanico
+   de la meta de 2035. Ocupa el lugar del dibujo de las otras columnas, a la
+   derecha y bajo el velo; en angosto se apaga. El largo de cada trazo (--len)
+   y su retardo (--d) vienen calculados desde Python (electrificacion_art.hero). */
+.el-hero { position: absolute; z-index: 0; top: 50%; right: 3vw;
+           height: min(78%, 820px); width: auto; max-width: 50vw;
+           aspect-ratio: 800 / 640; transform: translateY(-50%);
+           pointer-events: none; overflow: hidden; }
+.el-h { stroke: rgba(159, 186, 199, .10); stroke-width: 1;
+        animation: el-fade 1s ease-out both .1s; }
+.el-corfo { fill: rgba(231, 200, 115, .06); stroke: rgba(231, 200, 115, .2);
+            stroke-width: 1; stroke-dasharray: 4 6;
+            animation: el-fade 1.2s ease-out both .2s; }
+.el-abanico { fill: rgba(231, 200, 115, .12);
+              animation: el-fade 1s ease-out both 2.3s; }
+.el-l { fill: none; stroke-linejoin: round; stroke-linecap: round;
+        stroke-dasharray: var(--len); stroke-dashoffset: var(--len);
+        animation: el-trazo 1.4s cubic-bezier(.3,.6,.2,1) forwards var(--d); }
+.el-hist { stroke: #E7C873; stroke-width: 4;
+           filter: drop-shadow(0 0 10px rgba(231, 200, 115, .4)); }
+.el-rec  { stroke: rgba(232, 244, 246, .85); stroke-width: 4; }
+.el-meta { stroke: #E7C873; stroke-width: 3; }
+.el-tend { stroke: rgba(159, 186, 199, .55); stroke-width: 2; }
+.el-hoy  { fill: #071828; stroke: #E7C873; stroke-width: 2.4;
+           transform-box: fill-box; transform-origin: center;
+           animation: el-pop .4s cubic-bezier(.2,.9,.3,1.4) both 2s; }
+@keyframes el-fade  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes el-trazo { to { stroke-dashoffset: 0; } }
+@keyframes el-pop   { from { opacity: 0; transform: scale(.2); }
+                      to   { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .el-hero * { animation: none !important; stroke-dashoffset: 0 !important; }
+}
+@media (max-width: 900px) { .el-hero { display: none; } }
+
+/* ---------- el mapa del norte ----------
+   La imagen de la lámina 15, sin sus rótulos, y los rótulos encima en HTML
+   para que vayan traducidos. La leyenda va al lado; en angosto, debajo. Los
+   nombres de los cables se esconden en el teléfono: no caben. */
+.el-mapa { display: flex; gap: 24px; align-items: flex-start; }
+.el-mapa-img { position: relative; flex: 0 1 470px; min-width: 0;
+               border-radius: 12px; overflow: hidden; background: #050F19; }
+.el-mapa-img img { display: block; width: 100%; height: auto; }
+.el-rot { position: absolute; white-space: nowrap; font-size: 11.5px;
+          font-weight: 600; letter-spacing: .01em; color: #CFE3EA;
+          text-shadow: 0 1px 3px rgba(0, 0, 0, .8); pointer-events: none; }
+.el-rot.el-cable { color: #8FC3D2; font-weight: 500; font-size: 11px; }
+.el-rot.el-oro   { color: #E7C873; }
+.el-rot.el-rojo  { color: #F08A7E; }
+.el-ley { flex: 0 0 200px; padding-top: 6px; font-size: 12.5px;
+          line-height: 1.45; color: var(--co-grey); }
+.el-ley p { margin: 0; }
+.el-ley-t { font-size: 22px; line-height: 1.2; font-weight: 700; color: #C8912E; }
+.el-ley-s { margin: 4px 0 16px !important; }
+.el-ley-i { display: flex; gap: 9px; align-items: flex-start; margin-top: 8px !important; }
+.el-ley-i i { flex: 0 0 auto; margin-top: 4px; }
+.el-k-burbuja { width: 11px; height: 11px; border-radius: 50%;
+                background: rgba(231, 200, 115, .75); box-shadow: 0 0 0 2px rgba(231, 200, 115, .25); }
+.el-k-fibra { width: 16px; height: 0; margin-top: 8px !important;
+              border-top: 2px dashed #E0645A; }
+.el-k-cable { width: 16px; height: 0; margin-top: 8px !important;
+              border-top: 2px solid #8FC3D2; }
+.el-ley-n { margin-top: 14px !important; font-size: 11.5px; font-style: italic; }
+@media (max-width: 760px) {
+  .el-mapa { flex-direction: column; gap: 14px; }
+  .el-mapa-img { flex: none; width: 100%; }
+  .el-ley { flex: none; width: 100%; padding-top: 0; }
+  .el-rot { font-size: 10px; }
+  .el-rot.el-cable { display: none; }
+}
+
+/* ---------- la presentación adjunta ----------
+   La tarjeta del cierre de columna.css, con el peso del archivo al lado del
+   botón: este PDF pesa más de 30 MB y quien descarga en el teléfono quiere
+   saberlo antes. */
+.el-adjunto .co-btn { margin-right: 14px; }
+.el-adjunto-meta { display: inline-block; font-size: 13px; letter-spacing: .04em;
+                   color: #9FBAC7; vertical-align: middle; }
+
+/* el botón de línea del hero baja a la cascada: que no quede pegado al borde */
+#f-cascada { scroll-margin-top: 96px; }
