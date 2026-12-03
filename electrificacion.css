@@ -84,5 +84,18 @@
 .el-adjunto-meta { display: inline-block; font-size: 13px; letter-spacing: .04em;
                    color: #9FBAC7; vertical-align: middle; }
 
-/* el botón de línea del hero baja a la cascada: que no quede pegado al borde */
-#f-cascada { scroll-margin-top: 96px; }
+/* ---------- en el teléfono ----------
+   Los créditos de esta columna son largos («Fuente: SPEC con Galilei ·
+   generación 2026 estimada…») y el `nowrap` de vertimiento.css los sacaba de
+   la pantalla. Y el botón del documento de análisis no cabe en una línea con
+   el relleno de computador: partido en dos se pisaba con el «Sigue». */
+@media (max-width: 640px) {
+  .vt-fuente { white-space: normal; margin-left: 0; }
+}
+@media (max-width: 430px) {
+  .co-btns .co-btn { padding-inline: 14px; font-size: 15px; gap: 8px;
+                     text-align: center; }
+}
+@media (max-width: 380px) {
+  .co-btns .co-btn { padding-inline: 12px; font-size: 14px; }
+}
